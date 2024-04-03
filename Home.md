@@ -3,10 +3,10 @@
 ## About me: 
 My name is Michael Lee - I am a Dad, Husband, USMC (Veteran), Product Manager, and a learner of many things. My experience stems from product management in various backgrounds from SaaS web-application development to hardware IoT (Internet-of-Things) devices.
 
-# Vision: 
+## Vision: 
 Provide people with FREE resources that empowers them to build and refine their Product Management skills.
 
-# Mission: 
+## Mission: 
 Organize FREE Product Management resources all in one place for the world to see.
 
 ## My goal: 

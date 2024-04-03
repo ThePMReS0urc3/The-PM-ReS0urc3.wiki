@@ -1,6 +1,6 @@
 # Welcome to the The-PM-ReS0urc3 wiki!
 
-## About me
+## About me 👨‍👩‍👦
 My name is Michael Lee - I am a Dad, Husband, USMC (Veteran), Product Manager, and a learner of many things. My Product Management experience covers a multitude of technologies and products from SaaS web-application development to AI-enabled IoT (Internet-of-Things) devices that span industries across fortune 500 automotive companies, start-ups, regulated financial industries, etc.
 
 ## Vision 🔎

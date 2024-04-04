@@ -1,7 +1,9 @@
 # Welcome to The-PM-ReS0urc3 wiki!
 
 ## About me 👨‍👩‍👦
-My name is Michael Lee - I am a Dad, Husband, USMC (Veteran), Product Manager, and a learner of many things. My Product Management experience covers a multitude of technologies and products from SaaS web-application development to AI-enabled IoT (Internet-of-Things) devices that span industries across fortune 500 automotive companies, start-ups, regulated financial industries, etc.
+My name is Michael Lee - I am a Dad, Husband, USMC (Veteran), Product Manager, and a learner of many things. My Product Management experience covers a multitude of technologies and products from SaaS web-application development to AI-enabled IoT (Internet-of-Things) devices that span industries across fortune 500 automotive companies, start-ups, regulated financial industries, and more.
+
+In addition to being a Product Manager, I have spent time as an Agile Coach, Product Consultant, and a Scrum Master and have a deep passion for teaching, mentoring, and coaching whenever possible. 
 
 ## Vision 🔎
 Provide people with FREE resources that empowers them to build and refine their Product Management skills.

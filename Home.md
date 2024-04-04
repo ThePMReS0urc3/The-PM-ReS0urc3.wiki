@@ -19,5 +19,7 @@ I want to share my Product Management knowledge, the things I have learned in my
 
 * Finally this is all FREE - I will never charge for any content found here. All I ask is that you give credit where credit is due. If you share this content elsewhere or use it in your journey, PLEASE remember to credit me. 
 
+* Why Github? I don't know, really... it seemed like a fun and neat idea at the time. One thing I do like is that it's pretty "plain", black and white, to the point. Maybe one day, I'll convert to hosting this on a beautiful website.
+
 ## Donations 💕
 If you're up to it, a donation, however big or small, goes a long way to help me keep providing content here. I do this ALL ALONE - from writing, editing, collecting information, and designing most of the content.
